@@ -238,19 +238,16 @@ window.addEventListener('scroll', () => {
   var css = document.createElement('style');
   css.textContent = [
     '.lightbox-overlay{display:none;position:fixed;inset:0;z-index:99999;',
-    'background:rgba(12,15,25,0.72);align-items:center;justify-content:center;',
-    'padding:32px;box-sizing:border-box;cursor:zoom-out;}',
-    '.lightbox-overlay.active{display:flex;}',
-    '.lightbox-overlay img{max-width:min(70vw,720px);max-height:76vh;width:auto;height:auto;',
-    'border-radius:10px;box-shadow:0 24px 64px rgba(0,0,0,0.5);background:#fff;',
-    'animation:lb-zoom 0.18s ease;}',
-    '@keyframes lb-zoom{from{transform:scale(0.94);opacity:0;}to{transform:scale(1);opacity:1;}}',
-    '.lightbox-close{position:absolute;top:18px;right:26px;font-size:34px;line-height:1;',
+    'background:rgba(12,15,25,0.58);cursor:zoom-out;}',
+    '.lightbox-overlay.active{display:block;}',
+    '.lightbox-overlay img{position:fixed;border-radius:10px;',
+    'box-shadow:0 24px 64px rgba(0,0,0,0.5);background:#fff;opacity:0;',
+    'transition:left 0.22s ease,top 0.22s ease,width 0.22s ease,height 0.22s ease,opacity 0.22s ease;}',
+    '.lightbox-overlay.active img{opacity:1;}',
+    '.lightbox-close{position:fixed;top:18px;right:26px;font-size:34px;line-height:1;z-index:100000;',
     'color:#fff;background:none;border:none;cursor:pointer;opacity:0.85;transition:opacity 0.2s;}',
     '.lightbox-close:hover{opacity:1;}',
-    '@media (max-width:640px){.lightbox-overlay{padding:16px;}',
-    '.lightbox-overlay img{max-width:92vw;max-height:80vh;}',
-    '.lightbox-close{top:10px;right:14px;font-size:28px;}}'
+    '@media (max-width:640px){.lightbox-close{top:10px;right:14px;font-size:28px;}}'
   ].join('');
   document.head.appendChild(css);
 
@@ -266,11 +263,40 @@ window.addEventListener('scroll', () => {
   var img = overlay.querySelector('img');
   var close = overlay.querySelector('.lightbox-close');
 
-  function show(src) {
-    img.src = src;
+  // In-place zoom: grow around the thumbnail's own position, not screen center
+  function show(thumb) {
+    var r = thumb.getBoundingClientRect();
+    var nw = thumb.naturalWidth || r.width;
+    var nh = thumb.naturalHeight || r.height;
+    var maxW = window.innerWidth * 0.8;
+    var maxH = window.innerHeight * 0.82;
+    var w = r.width * 1.6;
+    var h = w * (nh / nw);
+    if (w > maxW) { w = maxW; h = w * (nh / nw); }
+    if (h > maxH) { h = maxH; w = h * (nw / nh); }
+    var cx = r.left + r.width / 2;
+    var cy = r.top + r.height / 2;
+    var left = cx - w / 2;
+    var top = cy - h / 2;
+    var m = 12;
+    left = Math.max(m, Math.min(left, window.innerWidth - w - m));
+    top = Math.max(m, Math.min(top, window.innerHeight - h - m));
+
+    // start at thumbnail rect, then animate to zoomed rect
+    img.style.width = r.width + 'px';
+    img.style.height = r.height + 'px';
+    img.style.left = r.left + 'px';
+    img.style.top = r.top + 'px';
+    img.src = thumb.src;
     overlay.classList.add('active');
     overlay.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
+    requestAnimationFrame(function () {
+      img.style.width = w + 'px';
+      img.style.height = h + 'px';
+      img.style.left = left + 'px';
+      img.style.top = top + 'px';
+    });
   }
   function hide() {
     overlay.classList.remove('active');
@@ -279,7 +305,7 @@ window.addEventListener('scroll', () => {
   }
 
   document.querySelectorAll('.pub-thumb img').forEach(function (thumb) {
-    thumb.addEventListener('click', function () { show(thumb.src); });
+    thumb.addEventListener('click', function () { show(thumb); });
   });
 
   overlay.addEventListener('click', function (e) { if (e.target === overlay) hide(); });
