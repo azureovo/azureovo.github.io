@@ -9,7 +9,6 @@ header:
 
 authors: "**Qingan Zhang**, Wensheng Li, Xiongfeng Yang, Chengying Gao"
 venue: "(AAAI) (CCF-A) (Accepted)"
-paperurl: ""
-code: ""
-link: ""
+paperurl: "https://azureovo.github.io/"
+code: "https://azureovo.github.io/"
 ---
