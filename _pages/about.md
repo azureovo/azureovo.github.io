@@ -221,83 +221,80 @@ window.addEventListener('scroll', () => {
 
 <!-- ========== Publication Image Lightbox (JS-injected to survive Markdown) ========== -->
 <script>
-(function () {
-  // Inject styles
+document.addEventListener('DOMContentLoaded', function () {
   var css = document.createElement('style');
   css.textContent = [
-    '.lightbox-overlay{display:none;position:fixed;inset:0;z-index:99999;',
-    'background:rgba(12,15,25,0.58);cursor:zoom-out;}',
+    '.lightbox-overlay{display:none;position:fixed;inset:0;z-index:2147483000;',
+    'background:rgba(10,12,20,0.62);cursor:zoom-out;}',
     '.lightbox-overlay.active{display:block;}',
     '.lightbox-overlay img{position:fixed;border-radius:10px;',
-    'box-shadow:0 24px 64px rgba(0,0,0,0.5);background:#fff;opacity:0;',
-    'transition:left 0.22s ease,top 0.22s ease,width 0.22s ease,height 0.22s ease,opacity 0.22s ease;}',
-    '.lightbox-overlay.active img{opacity:1;}',
-    '.lightbox-close{position:fixed;top:18px;right:26px;font-size:34px;line-height:1;z-index:100000;',
-    'color:#fff;background:none;border:none;cursor:pointer;opacity:0.85;transition:opacity 0.2s;}',
+    'box-shadow:0 24px 64px rgba(0,0,0,0.5);background:#fff;',
+    'transition:left .22s cubic-bezier(.4,0,.2,1),top .22s cubic-bezier(.4,0,.2,1),',
+    'width .22s cubic-bezier(.4,0,.2,1),height .22s cubic-bezier(.4,0,.2,1);}',
+    '.lightbox-close{position:fixed;top:16px;right:24px;font-size:34px;line-height:1;z-index:2147483001;',
+    'color:#fff;background:none;border:none;cursor:pointer;opacity:0.85;transition:opacity .2s;}',
     '.lightbox-close:hover{opacity:1;}',
+    '.pub-thumb img{cursor:zoom-in;}',
     '@media (max-width:640px){.lightbox-close{top:10px;right:14px;font-size:28px;}}'
   ].join('');
   document.head.appendChild(css);
 
-  // Inject overlay DOM
-  var overlay = document.createElement('div');
-  overlay.className = 'lightbox-overlay';
-  overlay.id = 'lightbox';
-  overlay.setAttribute('aria-hidden', 'true');
-  overlay.innerHTML = '<button class="lightbox-close" aria-label="\u5173\u95ed">&times;</button>' +
-                      '<img alt="\u8bba\u6587\u5c01\u9762\u653e\u5927\u56fe">';
-  document.body.appendChild(overlay);
+  var ov = document.createElement('div');
+  ov.className = 'lightbox-overlay';
+  ov.innerHTML = '<button class="lightbox-close" aria-label="\u5173\u95ed">&times;</button>' +
+                 '<img alt="\u8bba\u6587\u5c01\u9762\u653e\u5927\u56fe">';
+  document.body.appendChild(ov);
 
-  var img = overlay.querySelector('img');
-  var close = overlay.querySelector('.lightbox-close');
+  var im = ov.querySelector('img');
+  var x = ov.querySelector('.lightbox-close');
 
-  // In-place zoom: grow around the thumbnail's own position, not screen center
-  function show(thumb) {
+  function open(thumb) {
     var r = thumb.getBoundingClientRect();
+    if (r.width === 0) return;
     var nw = thumb.naturalWidth || r.width;
     var nh = thumb.naturalHeight || r.height;
-    var maxW = window.innerWidth * 0.8;
-    var maxH = window.innerHeight * 0.82;
-    var w = r.width * 1.6;
+    var vw = window.innerWidth, vh = window.innerHeight;
+    // clearly larger than the thumbnail, but capped so it stays in view
+    var w = Math.min(r.width * 2.6, vw * 0.66, 560);
     var h = w * (nh / nw);
-    if (w > maxW) { w = maxW; h = w * (nh / nw); }
-    if (h > maxH) { h = maxH; w = h * (nw / nh); }
-    var cx = r.left + r.width / 2;
-    var cy = r.top + r.height / 2;
-    var left = cx - w / 2;
-    var top = cy - h / 2;
-    var m = 12;
-    left = Math.max(m, Math.min(left, window.innerWidth - w - m));
-    top = Math.max(m, Math.min(top, window.innerHeight - h - m));
+    if (h > vh * 0.8) { h = vh * 0.8; w = h * (nw / nh); }
+    var left = r.left + r.width / 2 - w / 2;
+    var top = r.top + r.height / 2 - h / 2;
+    left = Math.max(12, Math.min(left, vw - w - 12));
+    top = Math.max(12, Math.min(top, vh - h - 12));
 
-    // start at thumbnail rect, then animate to zoomed rect
-    img.style.width = r.width + 'px';
-    img.style.height = r.height + 'px';
-    img.style.left = r.left + 'px';
-    img.style.top = r.top + 'px';
-    img.src = thumb.src;
-    overlay.classList.add('active');
-    overlay.setAttribute('aria-hidden', 'false');
+    im.src = thumb.src;
+    // start from the thumbnail's box, then animate out to the zoomed box
+    im.style.transition = 'none';
+    im.style.width = r.width + 'px';
+    im.style.height = r.height + 'px';
+    im.style.left = r.left + 'px';
+    im.style.top = r.top + 'px';
+    ov.classList.add('active');
     document.body.style.overflow = 'hidden';
     requestAnimationFrame(function () {
-      img.style.width = w + 'px';
-      img.style.height = h + 'px';
-      img.style.left = left + 'px';
-      img.style.top = top + 'px';
+      im.style.transition = '';
+      im.style.width = w + 'px';
+      im.style.height = h + 'px';
+      im.style.left = left + 'px';
+      im.style.top = top + 'px';
     });
   }
-  function hide() {
-    overlay.classList.remove('active');
-    overlay.setAttribute('aria-hidden', 'true');
+  function close() {
+    ov.classList.remove('active');
     document.body.style.overflow = '';
   }
 
   document.querySelectorAll('.pub-thumb img').forEach(function (thumb) {
-    thumb.addEventListener('click', function () { show(thumb); });
+    thumb.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      open(thumb);
+    }, true);
   });
 
-  overlay.addEventListener('click', function (e) { if (e.target === overlay) hide(); });
-  close.addEventListener('click', hide);
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
-})();
+  ov.addEventListener('click', function (e) { if (e.target === ov || e.target === im) close(); });
+  x.addEventListener('click', function (e) { e.stopPropagation(); close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+});
 </script>
