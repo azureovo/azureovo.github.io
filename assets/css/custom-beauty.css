@@ -1042,8 +1042,11 @@ h2.page-section-title::after {
 .page__footer {
   background: var(--bg-secondary) !important;
   border-top: 1px solid var(--border-color) !important;
-  margin-top: 3rem !important;
+  margin-top: 1.5rem !important;
 }
+
+/* 空的 page__meta（如主页）不占位，消除底部多余留白 */
+.page__meta:empty { display: none !important; }
 
 .page__footer footer {
   max-width: 1400px !important;
