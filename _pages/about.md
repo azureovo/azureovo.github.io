@@ -230,3 +230,38 @@ window.addEventListener('scroll', () => {
   if (masthead) masthead.classList.toggle('scrolled', window.scrollY > 20);
 });
 </script>
+
+<!-- ========== Publication Image Lightbox ========== -->
+<div class="lightbox-overlay" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightbox-close" aria-label="关闭">&times;</button>
+  <img id="lightbox-img" src="" alt="论文封面放大图">
+</div>
+
+<script>
+(function () {
+  var overlay = document.getElementById('lightbox');
+  var img = document.getElementById('lightbox-img');
+  var close = document.getElementById('lightbox-close');
+  if (!overlay) return;
+
+  function show(src) {
+    img.src = src;
+    overlay.classList.add('active');
+    overlay.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+  function hide() {
+    overlay.classList.remove('active');
+    overlay.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('.pub-thumb img').forEach(function (thumb) {
+    thumb.addEventListener('click', function () { show(thumb.src); });
+  });
+
+  overlay.addEventListener('click', function (e) { if (e.target === overlay) hide(); });
+  close.addEventListener('click', hide);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
+})();
+</script>
