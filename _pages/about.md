@@ -231,18 +231,40 @@ window.addEventListener('scroll', () => {
 });
 </script>
 
-<!-- ========== Publication Image Lightbox ========== -->
-<div class="lightbox-overlay" id="lightbox" aria-hidden="true">
-  <button class="lightbox-close" id="lightbox-close" aria-label="关闭">&times;</button>
-  <img id="lightbox-img" src="" alt="论文封面放大图">
-</div>
-
+<!-- ========== Publication Image Lightbox (JS-injected to survive Markdown) ========== -->
 <script>
 (function () {
-  var overlay = document.getElementById('lightbox');
-  var img = document.getElementById('lightbox-img');
-  var close = document.getElementById('lightbox-close');
-  if (!overlay) return;
+  // Inject styles
+  var css = document.createElement('style');
+  css.textContent = [
+    '.lightbox-overlay{display:none;position:fixed;inset:0;z-index:99999;',
+    'background:rgba(12,15,25,0.72);align-items:center;justify-content:center;',
+    'padding:32px;box-sizing:border-box;cursor:zoom-out;}',
+    '.lightbox-overlay.active{display:flex;}',
+    '.lightbox-overlay img{max-width:min(70vw,720px);max-height:76vh;width:auto;height:auto;',
+    'border-radius:10px;box-shadow:0 24px 64px rgba(0,0,0,0.5);background:#fff;',
+    'animation:lb-zoom 0.18s ease;}',
+    '@keyframes lb-zoom{from{transform:scale(0.94);opacity:0;}to{transform:scale(1);opacity:1;}}',
+    '.lightbox-close{position:absolute;top:18px;right:26px;font-size:34px;line-height:1;',
+    'color:#fff;background:none;border:none;cursor:pointer;opacity:0.85;transition:opacity 0.2s;}',
+    '.lightbox-close:hover{opacity:1;}',
+    '@media (max-width:640px){.lightbox-overlay{padding:16px;}',
+    '.lightbox-overlay img{max-width:92vw;max-height:80vh;}',
+    '.lightbox-close{top:10px;right:14px;font-size:28px;}}'
+  ].join('');
+  document.head.appendChild(css);
+
+  // Inject overlay DOM
+  var overlay = document.createElement('div');
+  overlay.className = 'lightbox-overlay';
+  overlay.id = 'lightbox';
+  overlay.setAttribute('aria-hidden', 'true');
+  overlay.innerHTML = '<button class="lightbox-close" aria-label="\u5173\u95ed">&times;</button>' +
+                      '<img alt="\u8bba\u6587\u5c01\u9762\u653e\u5927\u56fe">';
+  document.body.appendChild(overlay);
+
+  var img = overlay.querySelector('img');
+  var close = overlay.querySelector('.lightbox-close');
 
   function show(src) {
     img.src = src;
