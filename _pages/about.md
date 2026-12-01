@@ -64,7 +64,7 @@ redirect_from:
   </li>
   <li>
     <span class="news-date">2026.06</span>
-    预计进入<a href="https://www.bytedance.com/zh/">字节抖音</a>！
+    预计进入<a href="https://www.bytedance.com/zh/">字节抖音</a>，开始AI产品工作！
   </li>
   <li>
     <span class="news-date">2026.04</span>
@@ -76,7 +76,7 @@ redirect_from:
   </li>
   <li>
     <span class="news-date">2025.12</span>
-    给<a href="https://www.yuanshen.com/#/">米哈游</a>AI算法半年了！
+    进入<a href="https://www.yuanshen.com/#/">米哈游</a>，开始AI算法工作！
   </li>
 </ul>
 
