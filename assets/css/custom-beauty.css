@@ -369,6 +369,36 @@ body::after {
   margin-top: 0.3em;
 }
 
+/* Name-line inline icons (email / github) */
+.hero-name-cn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28em;
+  flex-wrap: wrap;
+}
+.hero-name-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.42em;
+  width: 1.7em;
+  height: 1.7em;
+  border-radius: 50%;
+  color: var(--accent) !important;
+  background: rgba(99, 102, 241, 0.1);
+  border: 1px solid rgba(99, 102, 241, 0.18);
+  text-decoration: none !important;
+  transition: all 0.2s;
+  vertical-align: middle;
+}
+.hero-name-icon i { font-size: 1em; }
+.hero-name-icon:hover {
+  background: var(--accent);
+  color: #fff !important;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
 .hero-tagline {
   font-size: 1.05em;
   color: var(--text-secondary);

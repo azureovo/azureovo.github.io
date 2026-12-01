@@ -17,27 +17,20 @@ redirect_from:
 
   <div class="hero-info">
     <h1 class="hero-name">
-      张清安
+      <span class="hero-name-cn">张清安
+        <a href="mailto:zhangqan@mail2.sysu.edu.cn" class="hero-name-icon" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a href="https://github.com/azureovo" class="hero-name-icon" target="_blank" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+      </span>
       <span class="hero-name-en">Qing'an Zhang</span>
     </h1>
-    
-    <p class="hero-tagline"></p>
 
-    <div class="hero-meta">
-      {% comment %}
-      <a href="/gallery/" class="hero-meta-item" title="快速浏览我">
-        <i class="fas fa-map-marker-alt"></i> 广州 & 深圳
-      </a>
-      <a href="/books/" class="hero-meta-item"><span class="tag-icon" style="margin-right:4px;">📖</span>阅读</a>
-      <a href="/town/" class="hero-meta-item"><span class="tag-icon" style="margin-right:4px;">🏝️</span>小岛</a>
-      {% endcomment %}
-      <a href="mailto:zhangqan@mail2.sysu.edu.cn" class="hero-meta-item hero-meta-icon" title="Email">
-        <i class="fas fa-envelope"></i>
-      </a>
-      <a href="https://github.com/azureovo" class="hero-meta-item hero-meta-icon" target="_blank" title="GitHub">
-        <i class="fab fa-github"></i>
-      </a>
-    </div>
+    <!-- 隐藏的快捷链接（需要时恢复为 hero-meta 内的 .hero-meta-item）：
+      /gallery/ 广州 & 深圳  ·  /books/ 阅读  ·  /town/ 小岛
+    -->
 
     <div class="hero-bio">
       <p>
