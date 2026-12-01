@@ -21,7 +21,7 @@ redirect_from:
       <span class="hero-name-en">Qing'an Zhang</span>
     </h1>
     
-    <p class="hero-tagline">不想每次都在触底反弹，所以要时刻保持意识。</p>
+    <p class="hero-tagline"></p>
 
     <div class="hero-meta">
       <a href="/gallery/" class="hero-meta-item" title="快速浏览我">
