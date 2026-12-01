@@ -127,7 +127,7 @@ redirect_from:
    logo="/images/bytedance.png"
    role="AI产品"
    company="字节 · 抖音"
-   date="2026.06 - 至今"
+   date="2026.06 - 2026.09"
 %}
 
 {% include experience-item.html
