@@ -76,7 +76,7 @@ redirect_from:
   </li>
   <li>
     <span class="news-date">2025.12</span>
-    给<a href="https://www.yuanshen.com/#/">米哈游</a>外包AI算法半年了！
+    给<a href="https://www.yuanshen.com/#/">米哈游</a>AI算法半年了！
   </li>
 </ul>
 
