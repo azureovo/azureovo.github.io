@@ -74,7 +74,7 @@ redirect_from:
   </li>
   <li>
     <span class="news-date">2025.12</span>
-    给<a href="https://www.yuanshen.com/#/">米哈游</a>外包产策半年了！
+    给<a href="https://www.yuanshen.com/#/">米哈游</a>外包AI算法半年了！
   </li>
 </ul>
 
@@ -137,7 +137,7 @@ redirect_from:
 
 {% include experience-item.html
    logo="/images/mhylogo.png"
-   role="AI算法产策"
+   role="AI算法"
    company="米哈游 · 在研游戏 · 功能研究组"
    date="2025.06 - 2025.12"
 %}
