@@ -221,70 +221,85 @@ window.addEventListener('scroll', () => {
 });
 </script>
 
-<!-- ========== Publication Image Lightbox (JS-injected to survive Markdown) ========== -->
+<!-- ========== Publication Image Lightbox — bubble popover (JS-injected) ========== -->
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   var css = document.createElement('style');
   css.textContent = [
-    '.lightbox-overlay{display:none;position:fixed;inset:0;z-index:2147483000;',
-    'background:rgba(10,12,20,0.62);cursor:zoom-out;}',
-    '.lightbox-overlay.active{display:block;}',
-    '.lightbox-overlay img{position:fixed;border-radius:10px;',
-    'box-shadow:0 24px 64px rgba(0,0,0,0.5);background:#fff;',
-    'transition:left .22s cubic-bezier(.4,0,.2,1),top .22s cubic-bezier(.4,0,.2,1),',
-    'width .22s cubic-bezier(.4,0,.2,1),height .22s cubic-bezier(.4,0,.2,1);}',
-    '.lightbox-close{position:fixed;top:16px;right:24px;font-size:34px;line-height:1;z-index:2147483001;',
-    'color:#fff;background:none;border:none;cursor:pointer;opacity:0.85;transition:opacity .2s;}',
-    '.lightbox-close:hover{opacity:1;}',
     '.pub-thumb img{cursor:zoom-in;}',
-    '@media (max-width:640px){.lightbox-close{top:10px;right:14px;font-size:28px;}}'
+    '.lb-ov{display:none;position:fixed;inset:0;z-index:2147483000;}',
+    '.lb-ov.show{display:block;}',
+    '.lb-pop{position:fixed;z-index:2147483001;box-sizing:border-box;padding:8px;',
+    'background:#fff;border:1px solid rgba(0,0,0,0.06);border-radius:14px;',
+    'box-shadow:0 12px 40px rgba(15,20,40,0.22);pointer-events:none;',
+    'opacity:0;transform:scale(0.9);transform-origin:center center;',
+    'transition:opacity .16s ease,transform .2s cubic-bezier(.34,1.56,.64,1);}',
+    '.lb-pop.show{opacity:1;transform:scale(1);pointer-events:auto;}',
+    '.lb-pop img{display:block;border-radius:8px;}',
+    '.lb-arrow{position:fixed;z-index:2147483001;width:0;height:0;pointer-events:none;opacity:0;transition:opacity .16s;}',
+    '.lb-arrow.show{opacity:1;}',
+    '.lb-arrow.up{border-left:9px solid transparent;border-right:9px solid transparent;border-bottom:9px solid #fff;}',
+    '.lb-arrow.down{border-left:9px solid transparent;border-right:9px solid transparent;border-top:9px solid #fff;}',
+    '.lb-x{position:absolute;top:-10px;right:-10px;width:26px;height:26px;border-radius:50%;',
+    'background:#313164;color:#fff;border:none;cursor:pointer;font-size:16px;line-height:1;',
+    'display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.25);}',
+    '.lb-x:hover{background:#4b4b8a;}'
   ].join('');
   document.head.appendChild(css);
 
   var ov = document.createElement('div');
-  ov.className = 'lightbox-overlay';
-  ov.innerHTML = '<button class="lightbox-close" aria-label="\u5173\u95ed">&times;</button>' +
-                 '<img alt="\u8bba\u6587\u5c01\u9762\u653e\u5927\u56fe">';
+  ov.className = 'lb-ov';
   document.body.appendChild(ov);
 
-  var im = ov.querySelector('img');
-  var x = ov.querySelector('.lightbox-close');
+  var pop = document.createElement('div');
+  pop.className = 'lb-pop';
+  pop.innerHTML = '<button class="lb-x" aria-label="\u5173\u95ed">&times;</button>' +
+                  '<img alt="\u8bba\u6587\u5c01\u9762\u653e\u5927\u56fe">';
+  document.body.appendChild(pop);
+  var im = pop.querySelector('img');
+  var xbtn = pop.querySelector('.lb-x');
+
+  var ar = document.createElement('div');
+  ar.className = 'lb-arrow';
+  document.body.appendChild(ar);
 
   function open(thumb) {
     var r = thumb.getBoundingClientRect();
-    if (r.width === 0) return;
-    var nw = thumb.naturalWidth || r.width;
-    var nh = thumb.naturalHeight || r.height;
+    if (!r.width) return;
     var vw = window.innerWidth, vh = window.innerHeight;
-    // clearly larger than the thumbnail, but capped so it stays in view
-    var w = Math.min(r.width * 2.6, vw * 0.66, 560);
-    var h = w * (nh / nw);
-    if (h > vh * 0.8) { h = vh * 0.8; w = h * (nw / nh); }
-    var left = r.left + r.width / 2 - w / 2;
-    var top = r.top + r.height / 2 - h / 2;
-    left = Math.max(12, Math.min(left, vw - w - 12));
-    top = Math.max(12, Math.min(top, vh - h - 12));
+    var nw = thumb.naturalWidth || 4, nh = thumb.naturalHeight || 3;
+    var pad = 8, as = 9;
+    var iw = Math.min(vw * 0.62, 520);
+    var ih = iw * nh / nw;
+    if (ih > vh * 0.64) { ih = vh * 0.64; iw = ih * nw / nh; }
+    var bw = iw + pad * 2, bh = ih + pad * 2;
 
     im.src = thumb.src;
-    // start from the thumbnail's box, then animate out to the zoomed box
-    im.style.transition = 'none';
-    im.style.width = r.width + 'px';
-    im.style.height = r.height + 'px';
-    im.style.left = r.left + 'px';
-    im.style.top = r.top + 'px';
-    ov.classList.add('active');
-    document.body.style.overflow = 'hidden';
-    requestAnimationFrame(function () {
-      im.style.transition = '';
-      im.style.width = w + 'px';
-      im.style.height = h + 'px';
-      im.style.left = left + 'px';
-      im.style.top = top + 'px';
-    });
+    im.style.width = iw + 'px';
+    im.style.height = ih + 'px';
+    pop.style.width = bw + 'px';
+
+    var cx = r.left + r.width / 2;
+    var left = Math.max(8, Math.min(cx - bw / 2, vw - bw - 8));
+    var above = (r.top - bh - as) >= 8;
+    var top = above ? (r.top - bh - as) : (r.bottom + as);
+    if (top + bh > vh - 8) top = Math.max(8, vh - bh - 8);
+
+    var ax = Math.max(left + 14, Math.min(cx, left + bw - 14));
+    ar.className = 'lb-arrow show ' + (above ? 'down' : 'up');
+    ar.style.left = (ax - 9) + 'px';
+    ar.style.top = (above ? (top + bh - 1) : (top - as + 1)) + 'px';
+
+    pop.style.left = left + 'px';
+    pop.style.top = top + 'px';
+    ov.classList.add('show');
+    pop.classList.add('show');
   }
+
   function close() {
-    ov.classList.remove('active');
-    document.body.style.overflow = '';
+    ov.classList.remove('show');
+    pop.classList.remove('show');
+    ar.classList.remove('show');
   }
 
   document.querySelectorAll('.pub-thumb img').forEach(function (thumb) {
@@ -295,8 +310,9 @@ document.addEventListener('DOMContentLoaded', function () {
     }, true);
   });
 
-  ov.addEventListener('click', function (e) { if (e.target === ov || e.target === im) close(); });
-  x.addEventListener('click', function (e) { e.stopPropagation(); close(); });
+  ov.addEventListener('click', close);
+  xbtn.addEventListener('click', function (e) { e.stopPropagation(); close(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  window.addEventListener('resize', close);
 });
 </script>
