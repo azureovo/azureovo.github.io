@@ -24,11 +24,13 @@ redirect_from:
     <p class="hero-tagline"></p>
 
     <div class="hero-meta">
+      {% comment %}
       <a href="/gallery/" class="hero-meta-item" title="快速浏览我">
         <i class="fas fa-map-marker-alt"></i> 广州 & 深圳
       </a>
       <a href="/books/" class="hero-meta-item"><span class="tag-icon" style="margin-right:4px;">📖</span>阅读</a>
       <a href="/town/" class="hero-meta-item"><span class="tag-icon" style="margin-right:4px;">🏝️</span>小岛</a>
+      {% endcomment %}
       <a href="mailto:zhangqan@mail2.sysu.edu.cn" class="hero-meta-item hero-meta-icon" title="Email">
         <i class="fas fa-envelope"></i>
       </a>
