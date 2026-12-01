@@ -76,18 +76,6 @@ redirect_from:
     <span class="news-date">2025.12</span>
     给<a href="https://www.yuanshen.com/#/">米哈游</a>外包产策半年了！
   </li>
-  <li>
-    <span class="news-date">2025.09</span>
-    成为中大计院量子计算与软件所研究生第二党支部组织委员。
-  </li>
-  <li>
-    <span class="news-date">2024.12</span>
-    进入智能与多媒体科学实验室，开始学习三维重建相关内容。
-  </li>
-  <li>
-    <span class="news-date">2024.09</span>
-    保研至中山大学。
-  </li>
 </ul>
 
 <div class="section-separator"></div>
