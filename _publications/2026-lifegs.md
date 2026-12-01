@@ -2,7 +2,7 @@
 title: "LifeGS: Commit-Consistent Verification of Structural Updates for Few-Shot Gaussian Splatting"
 collection: publications
 permalink: /publication/2026-lifegs
-date: 2026-12-01
+date: 2027-02-01
 
 header:
   teaser: "lifegs.png"
