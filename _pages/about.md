@@ -54,11 +54,11 @@ redirect_from:
 <ul class="news-timeline">
   <li>
     <span class="news-date">2026.12</span>
-    🎉 论文 <strong>LifeGS</strong> 被 <strong>AAAI 2027</strong> 接收为 <span style="background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;padding:2px 8px;border-radius:4px;font-weight:700;font-size:0.85em;">Accept</span> ！
+    🎉 论文 <strong>LifeGS</strong> 被 <strong>AAAI 2027</strong> 接收为 <span style="background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;padding:2px 8px;border-radius:4px;font-weight:700;font-size:0.85em;">Poster</span> ！
   </li>
   <li>
     <span class="news-date">2026.06</span>
-    🎉 论文 <strong>HERO</strong> 被 <strong>ECCV 2026</strong> <span style="background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;padding:2px 8px;border-radius:4px;font-weight:700;font-size:0.85em;">Accepted</span> ！
+    🎉 论文 <strong>HERO</strong> 被 <strong>ECCV 2026</strong> 接收为 <span style="background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;padding:2px 8px;border-radius:4px;font-weight:700;font-size:0.85em;">Poster</span> ！
   </li>
   <li>
     <span class="news-date">2026.06</span>
