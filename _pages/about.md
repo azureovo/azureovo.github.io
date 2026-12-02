@@ -62,6 +62,9 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 .jm-pub-item .pauthors{color:#4b5165;font-size:.9rem;margin:0 0 6px;line-height:1.55;}
 .jm-pub-item .pvenue{color:#6b7280;font-size:.9rem;margin:0 0 8px;}
 .jm-pub-item .pvenue em{color:#4f46e5;font-style:italic;font-weight:600;}
+.pmeta{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;margin:0 0 9px;}
+.pmeta .pvenue{margin:0 !important;}
+.pmeta .plinks{margin:0 !important;}
 .jm-pub-item .ptldr{color:#5b6072;font-size:.88rem;line-height:1.65;margin:0 0 9px;text-align:justify;}
 .jm-pub-item .plinks a{display:inline-block;margin:0 6px 4px 0;font-size:.84rem;color:#4f46e5;text-decoration:none;border:1px solid #e2e5f0;border-radius:7px;padding:3px 11px;transition:.15s;}
 .jm-pub-item .plinks a:hover{background:#eef0ff;}
@@ -170,7 +173,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
         <div class="pub-info">
           <p class="ptitle">LifeGS: Commit-Consistent Verification of Structural Updates for Few-Shot Gaussian Splatting</p>
           <p class="pauthors"><span class="jm-me">Qing'an Zhang</span>, Wensheng Li, Xiongfeng Yang, Chengying Gao</p>
-          <p class="pvenue"><em>AAAI 2027</em> · CCF-A · <span class="jm-badge">Poster</span></p>
+          <div class="pmeta"><span class="pvenue"><em>AAAI 2027</em> · CCF-A · <span class="jm-badge">Poster</span></span></div>
           <p class="ptldr lang-en">LifeGS treats Gaussian birth, perturbation and pruning as <b>verify-before-commit</b> transactions: a structural edit is committed only if it lowers event-local error without hurting any support view. It improves PSNR by up to 0.79 dB and cuts the Gaussian count by 35.9% on LLFF-3.</p>
           <p class="ptldr lang-zh">LifeGS 将高斯的生成、边界扰动与删除视为“先验证后提交”的事务：结构编辑先在沙盒中评估，只有不损害任何支持视角才提交。PSNR 最高提升 0.79dB，LLFF-3 上高斯数量减少 35.9%。</p>
         </div>
@@ -181,10 +184,12 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
         <div class="pub-info">
           <p class="ptitle"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_IR-HGP_Physically-Aware_Gaussian_Inverse_Rendering_for_High-Illumination_Scenes_via_Generative_CVPR_2026_paper.pdf">IR-HGP: Physically-Aware Gaussian Inverse Rendering for High-Illumination Scenes via Generative Priors</a></p>
           <p class="pauthors"><span class="jm-me">Qing'an Zhang</span>, Wensheng Li, Chengying Gao</p>
-          <p class="pvenue"><em>CVPR 2026</em> · CCF-A · <span class="jm-badge hl">Highlight</span></p>
+          <div class="pmeta">
+            <span class="pvenue"><em>CVPR 2026</em> · CCF-A · <span class="jm-badge hl">Highlight</span></span>
+            <span class="plinks"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_IR-HGP_Physically-Aware_Gaussian_Inverse_Rendering_for_High-Illumination_Scenes_via_Generative_CVPR_2026_paper.pdf">PDF</a></span>
+          </div>
           <p class="ptldr lang-en">IR-HGP achieves robust material–light disentanglement in high-illumination scenes via Hybrid Visibility Decomposition, a Generative Illumination Field Prior, and Physics-Aware Radiance Correction — reaching SOTA relighting and material recovery while reconstructing shiny reflective surfaces in real time.</p>
           <p class="ptldr lang-zh">IR-HGP 通过混合可见性分解、生成式光照先验与物理感知辐射校正三个模块，在强高光与复杂反射场景下实现稳健的材质-光照解耦，达到 SOTA 重光照效果并可实时渲染。</p>
-          <p class="plinks"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_IR-HGP_Physically-Aware_Gaussian_Inverse_Rendering_for_High-Illumination_Scenes_via_Generative_CVPR_2026_paper.pdf">PDF</a></p>
         </div>
       </div>
 
@@ -193,13 +198,12 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
         <div class="pub-info">
           <p class="ptitle"><a href="https://link.springer.com/chapter/10.1007/978-3-032-37624-4_25">HERO: Enhancing Multimodal Faithfulness via Dynamic Entropy-Aware Reinforcement Learning</a></p>
           <p class="pauthors">Xiongfeng Yang, <span class="jm-me">Qing'an Zhang</span>, Yuheng Zhang, Kun-Yu Lin, Jian-Fang Hu, Dongmei Jiang, Wei-Shi Zheng</p>
-          <p class="pvenue"><em>ECCV 2026</em> · CCF-B · <span class="jm-badge">Poster</span></p>
+          <div class="pmeta">
+            <span class="pvenue"><em>ECCV 2026</em> · CCF-B · <span class="jm-badge">Poster</span></span>
+            <span class="plinks"><a href="https://link.springer.com/chapter/10.1007/978-3-032-37624-4_25">PDF</a><a href="https://github.com/400lux-cyber/HERO" target="_blank">Code</a></span>
+          </div>
           <p class="ptldr lang-en">HERO uncovers the “Confidence Trap” in CoT-tuned LVLMs — low-entropy, high-confidence hallucinations — and mitigates it with an on-policy RL objective that up-weights low-entropy errors. It substantially reduces hallucinations on POPE, THRONE and AMBER while keeping reasoning ability.</p>
           <p class="ptldr lang-zh">HERO 揭示了 CoT 微调后大模型中的“置信度陷阱”（低熵高置信幻觉），用动态熵感知奖励的在线强化学习专门惩罚这类错误，在 POPE/THRONE/AMBER 上显著降低幻觉并保持推理能力。</p>
-          <p class="plinks">
-            <a href="https://link.springer.com/chapter/10.1007/978-3-032-37624-4_25">PDF</a>
-            <a href="https://github.com/400lux-cyber/HERO" target="_blank">Code</a>
-          </p>
         </div>
       </div>
 
