@@ -8,6 +8,8 @@ redirect_from:
   - /about.html
 ---
 
+<style>.masthead{display:none !important;}</style>
+
 <!-- ========== HERO PROFILE CARD ========== -->
 <div class="hero-profile">
   
@@ -26,6 +28,9 @@ redirect_from:
         </a>
         <a href="/cv/" class="hero-name-icon" title="CV">
           <i class="fas fa-file-lines"></i>
+        </a>
+        <a href="/3dscene/" class="hero-name-icon" title="3DGS">
+          <span style="font-size:1.15em;line-height:1;">🎮</span>
         </a>
       </span>
       <span class="hero-name-en">Qing'an Zhang</span>
