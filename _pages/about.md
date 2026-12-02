@@ -178,8 +178,8 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
           <p class="ptitle">LifeGS: Commit-Consistent Verification of Structural Updates for Few-Shot Gaussian Splatting</p>
           <p class="pauthors"><span class="jm-me">Qing'an Zhang</span>, Wensheng Li, Xiongfeng Yang, Chengying Gao</p>
           <div class="pmeta"><span class="pvenue"><em>AAAI 2027</em> · CCF-A · <span class="jm-badge">Poster</span></span></div>
-          <p class="ptldr lang-en">LifeGS treats Gaussian birth, perturbation and pruning as <b>verify-before-commit</b> transactions: a structural edit is committed only if it lowers event-local error without hurting any support view. It improves PSNR by up to 0.79 dB and cuts the Gaussian count by 35.9% on LLFF-3.</p>
-          <p class="ptldr lang-zh">LifeGS 将高斯的生成、边界扰动与删除视为“先验证后提交”的事务：结构编辑先在沙盒中评估，只有不损害任何支持视角才提交。PSNR 最高提升 0.79dB，LLFF-3 上高斯数量减少 35.9%。</p>
+          <p class="ptldr lang-en">LifeGS treats Gaussian birth, perturbation and pruning as verify-before-commit transactions: a structural edit is committed only if it lowers error without hurting any support view. It gains up to 0.79 dB PSNR and cuts the Gaussian count by 35.9% on LLFF-3.</p>
+          <p class="ptldr lang-zh">LifeGS 将高斯的生成、扰动与删除视为“先验证后提交”的事务：只有不损害任何支持视角时才提交结构编辑。PSNR 最高提升 0.79dB，LLFF-3 高斯数量减少 35.9%。</p>
         </div>
       </div>
 
@@ -192,8 +192,8 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
             <span class="pvenue"><em>CVPR 2026</em> · CCF-A · <span class="jm-badge hl">Highlight</span></span>
             <span class="plinks"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_IR-HGP_Physically-Aware_Gaussian_Inverse_Rendering_for_High-Illumination_Scenes_via_Generative_CVPR_2026_paper.pdf">PDF</a></span>
           </div>
-          <p class="ptldr lang-en">IR-HGP achieves robust material–light disentanglement in high-illumination scenes via Hybrid Visibility Decomposition, a Generative Illumination Field Prior, and Physics-Aware Radiance Correction — reaching SOTA relighting and material recovery while reconstructing shiny reflective surfaces in real time.</p>
-          <p class="ptldr lang-zh">IR-HGP 通过混合可见性分解、生成式光照先验与物理感知辐射校正三个模块，在强高光与复杂反射场景下实现稳健的材质-光照解耦，达到 SOTA 重光照效果并可实时渲染。</p>
+          <p class="ptldr lang-en">IR-HGP disentangles material and lighting in high-illumination scenes with three modules: hybrid visibility decomposition, generative illumination priors, and physics-aware radiance correction, reaching SOTA relighting with real-time rendering.</p>
+          <p class="ptldr lang-zh">IR-HGP 用混合可见性分解、生成式光照先验与物理感知辐射校正三个模块，在强高光场景下实现稳健的材质-光照解耦，达到 SOTA 重光照并可实时渲染。</p>
         </div>
       </div>
 
@@ -206,8 +206,8 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
             <span class="pvenue"><em>ECCV 2026</em> · CCF-B · <span class="jm-badge">Poster</span></span>
             <span class="plinks"><a href="https://link.springer.com/chapter/10.1007/978-3-032-37624-4_25">PDF</a><a href="https://github.com/400lux-cyber/HERO" target="_blank">Code</a></span>
           </div>
-          <p class="ptldr lang-en">HERO uncovers the “Confidence Trap” in CoT-tuned LVLMs — low-entropy, high-confidence hallucinations — and mitigates it with an on-policy RL objective that up-weights low-entropy errors. It substantially reduces hallucinations on POPE, THRONE and AMBER while keeping reasoning ability.</p>
-          <p class="ptldr lang-zh">HERO 揭示了 CoT 微调后大模型中的“置信度陷阱”（低熵高置信幻觉），用动态熵感知奖励的在线强化学习专门惩罚这类错误，在 POPE/THRONE/AMBER 上显著降低幻觉并保持推理能力。</p>
+          <p class="ptldr lang-en">HERO targets the “Confidence Trap” in CoT-tuned LVLMs (low-entropy, high-confidence hallucinations) with an on-policy RL objective that up-weights low-entropy errors, cutting hallucinations on POPE, THRONE and AMBER while keeping reasoning ability.</p>
+          <p class="ptldr lang-zh">HERO 针对 CoT 微调模型中的“置信度陷阱”（低熵高置信幻觉），用熵感知的在线强化学习惩罚这类错误，在 POPE/THRONE/AMBER 上显著降低幻觉并保持推理能力。</p>
         </div>
       </div>
 
