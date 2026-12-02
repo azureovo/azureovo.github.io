@@ -100,6 +100,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
   <a href="#pub">Publications</a>
   <a href="#edu">Education</a>
   <a href="#exp">Experience</a>
+  <a href="#award">Awards</a>
 </div></nav>
 
 <div class="jm-page">
@@ -295,6 +296,25 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
       </div>
       <div class="right">2021.09 – 2021.11</div>
     </div>
+  </section>
+
+  <!-- ===== Awards ===== -->
+  <section class="jm-sec" id="award">
+    <h2><span class="em">🏆</span>Awards</h2>
+    <ul class="jm-news lang-en">
+      <li><span class="jm-date">2024</span> Outstanding Graduate of UESTC</li>
+      <li><span class="jm-date">2023</span> National Encouragement Scholarship</li>
+      <li><span class="jm-date">2023</span> “Sky Guardian” Outstanding Student Enterprise Scholarship</li>
+      <li><span class="jm-date">2022</span> National Second Prize, China University Computer Design Competition</li>
+      <li><span class="jm-date">2022</span> China Collegiate Computing Contest · Network Technology Challenge</li>
+    </ul>
+    <ul class="jm-news lang-zh">
+      <li><span class="jm-date">2024</span> 电子科技大学优秀毕业生</li>
+      <li><span class="jm-date">2023</span> 国家励志奖学金</li>
+      <li><span class="jm-date">2023</span> 天空安全卫士企业奖学金</li>
+      <li><span class="jm-date">2022</span> 中国大学生计算机设计大赛 · 国家二等奖</li>
+      <li><span class="jm-date">2022</span> 中国高校计算机大赛 · 网络技术挑战赛</li>
+    </ul>
   </section>
 
   <div class="jm-footer">© 2026 张清安 · 广州 &amp; 深圳 · Made with ❤️</div>
