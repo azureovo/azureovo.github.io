@@ -9,10 +9,11 @@ redirect_from:
 ---
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap');
 .masthead{display:none !important;}
 .page__footer{display:none !important;}
-body{padding-top:54px !important;padding-bottom:0 !important;}
-.jm-page{max-width:960px;margin:0 auto;padding:0 18px 40px;font-family:'Inter','Noto Sans SC',system-ui,sans-serif;}
+body{font-family:'Georgia','Noto Serif SC','Songti SC',SimSun,'Times New Roman',serif !important;padding-top:54px !important;padding-bottom:0 !important;}
+.jm-page{max-width:960px;margin:0 auto;padding:0 18px 40px;font-family:inherit;}
 /* language visibility: default = English */
 body.lang-zh .lang-en{display:none !important;}
 body:not(.lang-zh) .lang-zh{display:none !important;}
