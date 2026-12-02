@@ -329,7 +329,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
     </ul>
   </section>
 
-  <div class="jm-footer">© 2026 张清安 · 广州 &amp; 深圳 · Made with ❤️</div>
+  <div class="jm-footer">© 2026 张清安 · 广州 &amp; 深圳</div>
 </div>
 
 <!-- ========== Language toggle ========== -->
