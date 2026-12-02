@@ -59,20 +59,8 @@ redirect_from:
     🎉 论文 <strong>HERO</strong> 被 <strong>ECCV 2026</strong> 接收为 <span style="background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;padding:2px 8px;border-radius:4px;font-weight:700;font-size:0.85em;">Poster</span> ！
   </li>
   <li>
-    <span class="news-date">2026.06</span>
-    预计进入<a href="https://www.bytedance.com/zh/">字节抖音</a>，开始AI产品工作！
-  </li>
-  <li>
     <span class="news-date">2026.04</span>
     🎉 论文 <strong>IR-HGP</strong> 被 <strong>CVPR 2026</strong> 接收为 <span style="background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;padding:2px 8px;border-radius:4px;font-weight:700;font-size:0.85em;">Highlight</span> ！
-  </li>
-  <li>
-    <span class="news-date">2026.02</span>
-    进入<a href="https://ieg.tencent.com/2023/index.html">腾讯IEG</a>，开始技术产品工作！
-  </li>
-  <li>
-    <span class="news-date">2025.12</span>
-    进入<a href="https://www.yuanshen.com/#/">米哈游</a>，开始AI算法工作！
   </li>
 </ul>
 
