@@ -79,10 +79,10 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 .jm-pub-item .plinks a:hover{background:#eef0ff;}
 .jm-me{font-weight:800;text-decoration:underline;text-underline-offset:3px;}
 /* edu / exp */
-.jm-row{display:flex;gap:16px;padding:13px 0;border-bottom:1px dashed #eceef5;align-items:stretch;}
+.jm-row{display:flex;gap:16px;padding:13px 0;border-bottom:1px dashed #eceef5;align-items:flex-start;}
 .jm-row:last-child{border-bottom:none;}
-.jm-logo{flex:0 0 54px;width:54px;align-self:stretch;min-height:54px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #ecebf5;border-radius:11px;padding:6px;box-sizing:border-box;}
-.jm-logo img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;}
+.jm-logo{flex:0 0 50px;width:50px;height:50px;align-self:flex-start;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #ecebf5;border-radius:11px;padding:5px;box-sizing:border-box;}
+.jm-logo img{width:100%;height:100%;object-fit:contain;}
 .jm-row .body{flex:1;min-width:0;}
 .jm-row .t1{font-weight:700;color:#161922;font-size:1rem;}
 .jm-row .t2{color:#4f46e5;font-size:.92rem;font-weight:600;}
