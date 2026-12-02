@@ -22,6 +22,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 .jm-nav .inner{max-width:960px;margin:0 auto;display:flex;align-items:center;gap:4px;flex-wrap:wrap;padding:9px 18px;}
 .jm-nav a{color:#5b6072;text-decoration:none;padding:6px 12px;border-radius:9px;font-weight:600;font-size:.9rem;transition:.18s;}
 .jm-nav a:hover{background:#eef0ff;color:#4f46e5;}
+.jm-nav .lang-btn{margin-left:auto;}
 /* profile */
 .jm-profile{display:flex;gap:34px;align-items:flex-start;margin:44px 0 8px;flex-wrap:wrap;}
 .jm-profile .txt{flex:1;min-width:280px;}
@@ -102,6 +103,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
   <a href="#edu">Education</a>
   <a href="#exp">Experience</a>
   <a href="#award">Awards</a>
+  <button id="langBtn" class="lang-btn" aria-label="Toggle language">中文</button>
 </div></nav>
 
 <div class="jm-page">
@@ -109,7 +111,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
   <!-- ===== Profile ===== -->
   <section class="jm-profile">
     <div class="txt">
-      <h1>张清安<span class="en">Qing'an Zhang</span><button id="langBtn" class="lang-btn" aria-label="Toggle language">中文</button></h1>
+      <h1>张清安<span class="en">Qing'an Zhang</span></h1>
       <h3 class="lang-en">M.Sc. Student in Computer Technology · Sun Yat-sen University</h3>
       <h3 class="lang-zh">计算机技术 · 硕士研究生 · 中山大学</h3>
       <p class="addr lang-en">
