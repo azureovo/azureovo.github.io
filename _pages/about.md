@@ -314,17 +314,15 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
   <section class="jm-sec" id="award">
     <h2><span class="em">🏆</span>Awards</h2>
     <ul class="awards lang-en">
-      <li><span>National Encouragement Scholarship</span><span class="yr">2024</span></li>
+      <li><span>National Encouragement Scholarship</span><span class="yr">2023, 2024</span></li>
       <li><span>Outstanding Graduate of UESTC</span><span class="yr">2024</span></li>
-      <li><span>National Encouragement Scholarship</span><span class="yr">2023</span></li>
       <li><span>“Sky Guardian” Outstanding Student Enterprise Scholarship</span><span class="yr">2023</span></li>
       <li><span>National Second Prize, China University Computer Design Competition</span><span class="yr">2022</span></li>
       <li><span>China Collegiate Computing Contest · Network Technology Challenge</span><span class="yr">2022</span></li>
     </ul>
     <ul class="awards lang-zh">
-      <li><span>国家励志奖学金</span><span class="yr">2024</span></li>
+      <li><span>国家励志奖学金</span><span class="yr">2023、2024</span></li>
       <li><span>电子科技大学优秀毕业生</span><span class="yr">2024</span></li>
-      <li><span>国家励志奖学金</span><span class="yr">2023</span></li>
       <li><span>天空安全卫士企业奖学金</span><span class="yr">2023</span></li>
       <li><span>中国大学生计算机设计大赛 · 国家二等奖</span><span class="yr">2022</span></li>
       <li><span>中国高校计算机大赛 · 网络技术挑战赛</span><span class="yr">2022</span></li>
