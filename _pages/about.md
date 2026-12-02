@@ -138,7 +138,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
         <a href="https://github.com/azureovo" target="_blank"><i class="fab fa-github"></i> GitHub</a>
         <a href="/cv/"><i class="fas fa-file-lines"></i> CV</a>
         <a href="tel:18150070267"><i class="fas fa-phone"></i> 18150070267</a>
-        <a href="javascript:void(0)" id="wechatBtn" title="微信 / WeChat（点击复制）"><i class="fas fa-comment-dots"></i> <span id="wxText">18150070267</span></a>
+        <a href="javascript:void(0)" id="wechatBtn" title="微信 / WeChat（点击复制）"><svg viewBox="0 0 576 512" fill="currentColor" aria-hidden="true" style="width:15px;height:auto;"><path d="M385.2 167.6c6.4 0 12.6 .3 18.8 1.1C387.4 90.3 303.3 32 207.7 32 100.5 32 13 104.8 13 197.4c0 53.4 29.3 97.5 77.9 131.6l-19.3 58.6 68-34.1c24.4 4.8 43.8 9.7 68.2 9.7 6.2 0 12.1-.3 18.3-.8-4-12.9-6.2-26.6-6.2-40.8-.1-84.9 72.9-154 165.3-154zM168.6 120.5c14.8 0 24.4 9.7 24.4 24.4 0 14.8-9.7 24.4-24.4 24.4-14.8 0-29.3-9.7-29.3-24.4 0-14.7 14.5-24.4 29.3-24.4zM332.3 169.3c-14.7 0-29.3-9.7-29.3-24.4 0-14.8 14.6-24.4 29.3-24.4 14.6 0 24.4 9.7 24.4 24.4 0 14.7-9.7 24.4-24.4 24.4zM563 319.2c0-77.9-77.8-141-165.3-141-92.7 0-165.3 63.1-165.3 141s72.6 141 165.3 141c19.5 0 39-4.9 58.6-9.7l53.4 29.3-14.6-48.8C539.7 400.4 563 362.9 563 319.2zM288.9 293.9c-9.7 0-19.5-9.7-19.5-19.5 0-9.7 9.8-19.5 19.5-19.5 14.8 0 24.4 9.7 24.4 19.5 0 9.8-9.6 19.5-24.4 19.5zM406.9 293.9c-9.7 0-19.5-9.7-19.5-19.5 0-9.7 9.8-19.5 19.5-19.5 14.8 0 24.4 9.7 24.4 19.5 0 9.8-9.6 19.5-24.4 19.5z"/></svg> <span id="wxText">18150070267</span></a>
       </div>
     </div>
     <div class="jm-photo"><img src="/images/profile.png" alt="张清安"></div>
