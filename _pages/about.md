@@ -34,7 +34,7 @@ redirect_from:
 
     <div class="hero-bio">
       <p>
-        我是<a href="https://cse.sysu.edu.cn/">中山大学计算机学院</a>2027应届硕士生，在<a href="https://www.sysu-imsl.com/index.html">智能与多媒体科学实验室</a>学习，受<a href="https://cse.sysu.edu.cn/teacher/GaoChengying">高成英老师</a>指导，我在<a href="https://sise.uestc.edu.cn/">电子科技大学信软学院</a>完成了本科学业，<a href="https://sise.uestc.edu.cn/info/1036/5685.htm">姚远哲</a>老师帮助了我很多。<br>我的研究兴趣主要集中在非受控极端场景物体三维重建、多模态幻觉缓解等3D优化方向。我同时有丰富的产品和算法从事经验，目前正在积极寻找工作，预计2027年6月毕业。
+        我是<a href="https://cse.sysu.edu.cn/">中山大学计算机学院</a>2027应届硕士生，在<a href="https://www.sysu-imsl.com/index.html">智能与多媒体科学实验室</a>学习，受<a href="https://cse.sysu.edu.cn/teacher/GaoChengying">高成英</a>老师指导，我在<a href="https://sise.uestc.edu.cn/">电子科技大学信软学院</a>完成了本科学业，<a href="https://sise.uestc.edu.cn/info/1036/5685.htm">姚远哲</a>老师帮助了我很多。我的研究兴趣主要集中在非受控极端场景物体三维重建、多模态幻觉缓解等3D优化方向。我同时有丰富的产品和算法从事经验，目前正在积极寻找工作，预计2027年6月毕业。
       </p>
     </div>
 
