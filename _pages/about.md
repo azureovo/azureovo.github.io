@@ -28,8 +28,8 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 /* profile */
 .jm-profile{display:flex;gap:34px;align-items:flex-start;margin:44px 0 8px;flex-wrap:wrap;}
 .jm-profile .txt{flex:1;min-width:280px;}
-.jm-profile h1{font-size:2rem;font-weight:800;margin:0 0 8px;letter-spacing:-.02em;color:#161922;line-height:1.2;display:flex;align-items:center;flex-wrap:wrap;gap:10px;}
-.jm-profile h1 .en{font-size:.95rem;font-weight:600;color:#8a90a2;letter-spacing:.05em;}
+.jm-profile h1{font-size:2rem;font-weight:800;margin:0 0 8px;letter-spacing:-.02em;color:#161922;line-height:1.2;display:flex;align-items:flex-end;flex-wrap:wrap;gap:10px;}
+.jm-profile h1 .en{font-size:.95rem;font-weight:600;color:#8a90a2;letter-spacing:.05em;padding-bottom:4px;}
 .lang-btn{font:inherit;font-size:.74rem;font-weight:700;color:#4f46e5;background:#eef0ff;border:1px solid #d8d9f5;border-radius:999px;padding:3px 12px;cursor:pointer;transition:.18s;line-height:1.4;}
 .lang-btn:hover{background:#4f46e5;color:#fff;border-color:#4f46e5;}
 .jm-profile h3{font-size:1rem;font-weight:600;color:#4f46e5;margin:0 0 14px;}
