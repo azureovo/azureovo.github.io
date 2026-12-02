@@ -187,8 +187,8 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
           <p class="ptitle">LifeGS: Commit-Consistent Verification of Structural Updates for Few-Shot Gaussian Splatting</p>
           <p class="pauthors"><span class="jm-me">Qing'an Zhang</span>, Wensheng Li, Xiongfeng Yang, Chengying Gao</p>
           <div class="pmeta"><span class="pvenue"><em>AAAI 2027</em> · CCF-A · <span class="jm-badge">Poster</span></span></div>
-          <p class="ptldr lang-en">LifeGS treats Gaussian birth, perturbation and pruning as verify-before-commit transactions: a structural edit is committed only if it lowers error without hurting any support view. It gains up to 0.79 dB PSNR and cuts the Gaussian count by 35.9% on LLFF-3.</p>
-          <p class="ptldr lang-zh">LifeGS 将高斯的生成、扰动与删除视为“先验证后提交”的事务：只有不损害任何支持视角时才提交结构编辑。PSNR 最高提升 0.79dB，LLFF-3 高斯数量减少 35.9%。</p>
+          <p class="ptldr lang-en">LifeGS treats Gaussian birth, perturbation and pruning as verify-before-commit transactions: a structural edit is committed only if it lowers error without hurting any support view. It achieves superior reconstruction quality and a more compact Gaussian representation.</p>
+          <p class="ptldr lang-zh">LifeGS 将高斯的生成、扰动与删除视为“先验证后提交”的事务：只有不损害任何支持视角时才提交结构编辑，在标准数据集上取得了优越的重建质量与更紧凑的高斯表示。</p>
         </div>
       </div>
 
