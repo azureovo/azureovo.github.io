@@ -12,8 +12,9 @@ redirect_from:
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap');
 .masthead{display:none !important;}
 .page__footer{display:none !important;}
-body{font-family:'Georgia','Noto Serif SC','Songti SC',SimSun,'Times New Roman',serif !important;padding-top:54px !important;padding-bottom:0 !important;}
-.jm-page{max-width:960px;margin:0 auto;padding:0 18px 40px;font-family:inherit;}
+body{font-family:'Georgia','Noto Serif SC','Songti SC',SimSun,'Times New Roman',serif !important;background:#f4f2fb !important;padding-top:54px !important;padding-bottom:0 !important;}
+article.page,.page__inner-wrap,.page__content{background:transparent !important;}
+.jm-page{max-width:980px;margin:22px auto 40px;background:#fff;border-radius:18px;box-shadow:0 12px 40px rgba(80,70,140,.10);padding:26px 40px 36px;font-family:inherit;}
 /* language visibility: default = English */
 body.lang-zh .lang-en{display:none !important;}
 body:not(.lang-zh) .lang-zh{display:none !important;}
@@ -52,6 +53,11 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 .jm-date{display:inline-block;min-width:66px;color:#8a90a2;font-weight:700;font-size:.84rem;font-family:'JetBrains Mono',monospace;}
 .jm-badge{display:inline-block;padding:1px 9px;border-radius:999px;font-size:.76rem;font-weight:700;color:#fff;background:linear-gradient(135deg,#8b5cf6,#6d28d9);vertical-align:middle;margin-left:2px;}
 .jm-badge.hl{background:linear-gradient(135deg,#f59e0b,#d97706);}
+/* awards */
+.awards{list-style:none;margin:0;padding:0;}
+.awards li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 0;border-bottom:1px dashed #eceef5;color:#2b3040;font-size:.96rem;line-height:1.5;}
+.awards li:last-child{border-bottom:none;}
+.awards .yr{color:#8a90a2;font-weight:700;font-size:.85rem;white-space:nowrap;font-family:'JetBrains Mono',monospace;}
 /* publications (flex rows, thumbnail matches text height) */
 .jm-pub-item{display:flex;gap:22px;align-items:stretch;padding:20px 0;border-bottom:1px solid #f1f2f8;}
 .jm-pub-item:last-child{border-bottom:none;}
@@ -86,6 +92,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 .jm-attach a:hover{text-decoration:underline;}
 .jm-footer{text-align:center;color:#a5abbd;font-size:.8rem;margin-top:52px;padding-top:18px;border-top:1px solid #f0f1f7;}
 @media(max-width:640px){
+  .jm-page{padding:18px 16px 26px;margin:14px auto 24px;border-radius:12px;}
   .jm-profile{flex-direction:column-reverse;align-items:center;text-align:center;}
   .jm-social{justify-content:center;}
   .jm-profile h1{font-size:2rem;justify-content:center;}
@@ -304,19 +311,19 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
   <!-- ===== Awards ===== -->
   <section class="jm-sec" id="award">
     <h2><span class="em">🏆</span>Awards</h2>
-    <ul class="jm-news lang-en">
-      <li><span class="jm-date">2024</span> Outstanding Graduate of UESTC</li>
-      <li><span class="jm-date">2023</span> National Encouragement Scholarship</li>
-      <li><span class="jm-date">2023</span> “Sky Guardian” Outstanding Student Enterprise Scholarship</li>
-      <li><span class="jm-date">2022</span> National Second Prize, China University Computer Design Competition</li>
-      <li><span class="jm-date">2022</span> China Collegiate Computing Contest · Network Technology Challenge</li>
+    <ul class="awards lang-en">
+      <li><span>Outstanding Graduate of UESTC</span><span class="yr">2024</span></li>
+      <li><span>National Encouragement Scholarship</span><span class="yr">2023</span></li>
+      <li><span>“Sky Guardian” Outstanding Student Enterprise Scholarship</span><span class="yr">2023</span></li>
+      <li><span>National Second Prize, China University Computer Design Competition</span><span class="yr">2022</span></li>
+      <li><span>China Collegiate Computing Contest · Network Technology Challenge</span><span class="yr">2022</span></li>
     </ul>
-    <ul class="jm-news lang-zh">
-      <li><span class="jm-date">2024</span> 电子科技大学优秀毕业生</li>
-      <li><span class="jm-date">2023</span> 国家励志奖学金</li>
-      <li><span class="jm-date">2023</span> 天空安全卫士企业奖学金</li>
-      <li><span class="jm-date">2022</span> 中国大学生计算机设计大赛 · 国家二等奖</li>
-      <li><span class="jm-date">2022</span> 中国高校计算机大赛 · 网络技术挑战赛</li>
+    <ul class="awards lang-zh">
+      <li><span>电子科技大学优秀毕业生</span><span class="yr">2024</span></li>
+      <li><span>国家励志奖学金</span><span class="yr">2023</span></li>
+      <li><span>天空安全卫士企业奖学金</span><span class="yr">2023</span></li>
+      <li><span>中国大学生计算机设计大赛 · 国家二等奖</span><span class="yr">2022</span></li>
+      <li><span>中国高校计算机大赛 · 网络技术挑战赛</span><span class="yr">2022</span></li>
     </ul>
   </section>
 
