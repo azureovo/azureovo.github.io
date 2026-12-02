@@ -36,7 +36,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 .jm-profile .addr{color:#5b6072;line-height:1.75;margin:0 0 14px;font-size:.95rem;}
 .jm-profile .addr a{color:#4f46e5;}
 .jm-social{display:flex;flex-wrap:wrap;gap:8px;}
-.jm-social a{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border:1px solid #e2e5f0;border-radius:999px;color:#4f46e5;text-decoration:none;font-size:.88rem;font-weight:600;background:#fff;transition:.2s;}
+.jm-social a{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border:1px solid #e2e5f0;border-radius:999px;color:#4f46e5;text-decoration:none;font-size:.8rem;font-weight:600;background:#fff;transition:.2s;}
 .jm-social a:hover{background:#4f46e5;color:#fff;border-color:#4f46e5;transform:translateY(-1px);box-shadow:0 8px 18px rgba(99,102,241,.22);}
 .jm-photo img{width:200px;max-width:42vw;border-radius:16px;box-shadow:0 12px 34px rgba(60,70,120,.2);display:block;}
 /* sections */
@@ -135,9 +135,10 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
         Email: <u><code>zhangqan[at]mail2.sysu.edu.cn</code></u>
       </p>
       <div class="jm-social">
-        <a href="mailto:zhangqan@mail2.sysu.edu.cn"><i class="fas fa-envelope"></i> Email</a>
         <a href="https://github.com/azureovo" target="_blank"><i class="fab fa-github"></i> GitHub</a>
         <a href="/cv/"><i class="fas fa-file-lines"></i> CV</a>
+        <a href="tel:18150070267"><i class="fas fa-phone"></i> 18150070267</a>
+        <a href="javascript:void(0)" id="wechatBtn" title="微信 / WeChat（点击复制）"><i class="fas fa-comment-dots"></i> <span id="wxText">18150070267</span></a>
       </div>
     </div>
     <div class="jm-photo"><img src="/images/profile.png" alt="张清安"></div>
@@ -341,6 +342,20 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
   function apply(){ btn.textContent = document.body.classList.contains('lang-zh') ? 'EN' : '中文'; }
   btn.addEventListener('click', function(){ document.body.classList.toggle('lang-zh'); apply(); });
   apply();
+})();
+</script>
+
+<!-- ========== WeChat copy ========== -->
+<script>
+(function(){
+  var wb = document.getElementById('wechatBtn');
+  if(!wb) return;
+  wb.addEventListener('click', function(){
+    var num = '18150070267';
+    var txt = document.getElementById('wxText');
+    function done(){ if(txt){ var o = txt.textContent; txt.textContent = '已复制 ✓'; setTimeout(function(){ txt.textContent = o; }, 1200); } }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(num).then(done).catch(done); } else { done(); }
+  });
 })();
 </script>
 
