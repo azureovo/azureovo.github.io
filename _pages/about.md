@@ -10,7 +10,8 @@ redirect_from:
 
 <style>
 .masthead{display:none !important;}
-body{padding-top:54px !important;}
+.page__footer{display:none !important;}
+body{padding-top:54px !important;padding-bottom:0 !important;}
 .jm-page{max-width:960px;margin:0 auto;padding:0 18px 40px;font-family:'Inter','Noto Sans SC',system-ui,sans-serif;}
 /* language visibility: default = English */
 body.lang-zh .lang-en{display:none !important;}
