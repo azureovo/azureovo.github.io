@@ -10,10 +10,10 @@ redirect_from:
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap');
-html{font-size:15px;}
+html{font-size:15px;background:#f4f2fb;}
 .masthead{display:none !important;}
 .page__footer{display:none !important;}
-body{font-family:'Georgia','Noto Serif SC','Songti SC',SimSun,'Times New Roman',serif !important;font-size:15px !important;background:#f4f2fb !important;padding-top:54px !important;padding-bottom:0 !important;}
+body{font-family:'Georgia','Noto Serif SC','Songti SC',SimSun,'Times New Roman',serif !important;font-size:15px !important;background:#f4f2fb !important;min-height:100vh;padding-top:54px !important;padding-bottom:0 !important;}
 article.page,.page__inner-wrap,.page__content{background:transparent !important;}
 .jm-page{max-width:980px;margin:22px auto 40px;background:#fff;border-radius:18px;box-shadow:0 12px 40px rgba(80,70,140,.10);padding:26px 40px 36px;font-family:inherit;}
 /* language visibility: default = English */
