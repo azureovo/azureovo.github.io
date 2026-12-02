@@ -24,6 +24,9 @@ redirect_from:
         <a href="https://github.com/azureovo" class="hero-name-icon" target="_blank" title="GitHub">
           <i class="fab fa-github"></i>
         </a>
+        <a href="/cv/" class="hero-name-icon" title="CV">
+          <i class="fas fa-file-lines"></i>
+        </a>
       </span>
       <span class="hero-name-en">Qing'an Zhang</span>
     </h1>
