@@ -298,7 +298,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
         <div class="t1 lang-zh">四川航天技术研究院 (CASIC)</div>
         <div class="t2 lang-en">Application Engineer</div><div class="t2 lang-zh">应用工程师</div>
       </div>
-      <div class="right">2023.05 – 2023.07</div>
+      <div class="right">2023.05 – 2023.09</div>
     </div>
     <div class="jm-row">
       <div class="jm-logo"><img src="/images/天空logo黑色.png" alt="Digital Sky"></div>
