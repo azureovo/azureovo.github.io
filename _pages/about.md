@@ -184,7 +184,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
       <div class="jm-pub-item">
         <div class="pub-thumb"><img src="/images/HPC.png" alt="IR-HGP"></div>
         <div class="pub-info">
-          <p class="ptitle"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_IR-HGP_Physically-Aware_Gaussian_Inverse_Rendering_for_High-Illumination_Scenes_via_Generative_CVPR_2026_paper.pdf">IR-HGP: Physically-Aware Gaussian Inverse Rendering for High-Illumination Scenes via Generative Priors</a></p>
+          <p class="ptitle">IR-HGP: Physically-Aware Gaussian Inverse Rendering for High-Illumination Scenes via Generative Priors</p>
           <p class="pauthors"><span class="jm-me">Qing'an Zhang</span>, Wensheng Li, Chengying Gao</p>
           <div class="pmeta">
             <span class="pvenue"><em>CVPR 2026</em> · CCF-A · <span class="jm-badge hl">Highlight</span></span>
@@ -198,7 +198,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
       <div class="jm-pub-item">
         <div class="pub-thumb"><img src="/images/systemmmmmm.png" alt="HERO"></div>
         <div class="pub-info">
-          <p class="ptitle"><a href="https://link.springer.com/chapter/10.1007/978-3-032-37624-4_25">HERO: Enhancing Multimodal Faithfulness via Dynamic Entropy-Aware Reinforcement Learning</a></p>
+          <p class="ptitle">HERO: Enhancing Multimodal Faithfulness via Dynamic Entropy-Aware Reinforcement Learning</p>
           <p class="pauthors">Xiongfeng Yang, <span class="jm-me">Qing'an Zhang</span>, Yuheng Zhang, Kun-Yu Lin, Jian-Fang Hu, Dongmei Jiang, Wei-Shi Zheng</p>
           <div class="pmeta">
             <span class="pvenue"><em>ECCV 2026</em> · CCF-B · <span class="jm-badge">Poster</span></span>
