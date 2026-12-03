@@ -237,7 +237,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
         <div class="t3 lang-en">Admitted via recommendation · B.Eng. GPA top 4% (rank 5/121)</div>
         <div class="t3 lang-zh">保研入学 · 本科综合成绩 91.05，专业排名 5/121</div>
       </div>
-      <div class="right">2024 – 2027</div>
+      <div class="right">2024.09 – 2027.06</div>
     </div>
     <div class="jm-row">
       <div class="jm-logo"><img src="/images/电子科技大学-logo-2048px.png" alt="UESTC"></div>
@@ -249,7 +249,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
         <div class="t3 lang-en">School of Information and Software Engineering</div>
         <div class="t3 lang-zh">信息与软件工程学院</div>
       </div>
-      <div class="right">2019 – 2024</div>
+      <div class="right">2019.09 – 2024.06</div>
     </div>
     <div class="jm-attach lang-en">
       📎 <a href="/files/成绩单.pdf" target="_blank">Transcript</a>
