@@ -230,8 +230,8 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
     <div class="jm-row">
       <div class="jm-logo"><img src="/images/中山大学-logo-2048px.png" alt="SYSU"></div>
       <div class="body">
-        <div class="t1 lang-en">Sun Yat-sen University (SYSU) <span class="sch-985">985</span></div>
-        <div class="t1 lang-zh">中山大学 (SYSU) <span class="sch-985">985</span></div>
+        <div class="t1 lang-en">Sun Yat-sen University (SYSU)</div>
+        <div class="t1 lang-zh">中山大学 (SYSU)</div>
         <div class="t2 lang-en">M.Sc. in Computer Technology</div>
         <div class="t2 lang-zh">计算机技术 · 硕士研究生</div>
         <div class="t3 lang-en">Admitted via recommendation · B.Eng. GPA top 4% (rank 5/121)</div>
@@ -242,8 +242,8 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
     <div class="jm-row">
       <div class="jm-logo"><img src="/images/电子科技大学-logo-2048px.png" alt="UESTC"></div>
       <div class="body">
-        <div class="t1 lang-en">University of Electronic Science and Technology of China (UESTC) <span class="sch-985">985</span></div>
-        <div class="t1 lang-zh">电子科技大学 (UESTC) <span class="sch-985">985</span></div>
+        <div class="t1 lang-en">University of Electronic Science and Technology of China (UESTC)</div>
+        <div class="t1 lang-zh">电子科技大学 (UESTC)</div>
         <div class="t2 lang-en">B.Eng. in Software Engineering</div>
         <div class="t2 lang-zh">软件工程 · 工学学士</div>
         <div class="t3 lang-en">School of Information and Software Engineering</div>
