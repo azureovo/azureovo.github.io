@@ -85,6 +85,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 .jm-logo img{width:100%;height:100%;object-fit:contain;}
 .jm-row .body{flex:1;min-width:0;}
 .jm-row .t1{font-weight:700;color:#161922;font-size:1rem;}
+.sch-985{display:inline-block;font-size:.7rem;font-weight:700;color:#fff;background:linear-gradient(135deg,#ef4444,#dc2626);border-radius:5px;padding:0 6px;margin-left:6px;vertical-align:2px;letter-spacing:.02em;}
 .jm-row .t2{color:#4f46e5;font-size:.92rem;font-weight:600;}
 .jm-row .t3{color:#8a90a2;font-size:.85rem;margin-top:3px;}
 .jm-row .right{flex:0 0 auto;color:#8a90a2;font-size:.84rem;font-weight:600;text-align:right;padding-top:2px;white-space:nowrap;}
@@ -229,7 +230,8 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
     <div class="jm-row">
       <div class="jm-logo"><img src="/images/中山大学-logo-2048px.png" alt="SYSU"></div>
       <div class="body">
-        <div class="t1">Sun Yat-sen University (SYSU)</div>
+        <div class="t1 lang-en">Sun Yat-sen University (SYSU) <span class="sch-985">985</span></div>
+        <div class="t1 lang-zh">中山大学 (SYSU) <span class="sch-985">985</span></div>
         <div class="t2 lang-en">M.Sc. in Computer Technology</div>
         <div class="t2 lang-zh">计算机技术 · 硕士研究生</div>
         <div class="t3 lang-en">Admitted via recommendation · B.Eng. GPA top 4% (rank 5/121)</div>
@@ -240,7 +242,8 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
     <div class="jm-row">
       <div class="jm-logo"><img src="/images/电子科技大学-logo-2048px.png" alt="UESTC"></div>
       <div class="body">
-        <div class="t1">University of Electronic Science and Technology of China (UESTC)</div>
+        <div class="t1 lang-en">University of Electronic Science and Technology of China (UESTC) <span class="sch-985">985</span></div>
+        <div class="t1 lang-zh">电子科技大学 (UESTC) <span class="sch-985">985</span></div>
         <div class="t2 lang-en">B.Eng. in Software Engineering</div>
         <div class="t2 lang-zh">软件工程 · 工学学士</div>
         <div class="t3 lang-en">School of Information and Software Engineering</div>
