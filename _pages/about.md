@@ -106,12 +106,12 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 </style>
 
 <nav class="jm-nav"><div class="inner">
-  <a href="#bio">Biography</a>
-  <a href="#news">News</a>
-  <a href="#pub">Publications</a>
-  <a href="#edu">Education</a>
-  <a href="#exp">Experience</a>
-  <a href="#award">Awards</a>
+  <a href="#bio"><span class="lang-en">Biography</span><span class="lang-zh">简介</span></a>
+  <a href="#news"><span class="lang-en">News</span><span class="lang-zh">动态</span></a>
+  <a href="#pub"><span class="lang-en">Publications</span><span class="lang-zh">论文</span></a>
+  <a href="#edu"><span class="lang-en">Education</span><span class="lang-zh">教育</span></a>
+  <a href="#exp"><span class="lang-en">Experience</span><span class="lang-zh">经历</span></a>
+  <a href="#award"><span class="lang-en">Awards</span><span class="lang-zh">荣誉</span></a>
   <button id="langBtn" class="lang-btn" aria-label="Toggle language">中文</button>
 </div></nav>
 
@@ -147,7 +147,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 
   <!-- ===== Biography ===== -->
   <section class="jm-sec" id="bio">
-    <h2><span class="em">👤</span>Biography</h2>
+    <h2><span class="em">👤</span><span class="lang-en">Biography</span><span class="lang-zh">个人简介</span></h2>
     <div class="jm-bio">
       <div class="lang-en">
         <p>I am a final-year M.Sc. student at the <a href="https://cse.sysu.edu.cn/">School of Computer Science, Sun Yat-sen University</a>, working in the <a href="https://www.sysu-imsl.com/index.html">Intelligent and Multimedia Science Lab (IMSL)</a> under the supervision of <a href="https://cse.sysu.edu.cn/teacher/GaoChengying">Prof. Chengying Gao</a>. I received my B.Eng. from the <a href="https://sise.uestc.edu.cn/">School of Information and Software Engineering, UESTC</a>, where I was greatly helped by <a href="https://sise.uestc.edu.cn/info/1036/5685.htm">Prof. Yuanzhe Yao</a>.</p>
@@ -164,7 +164,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 
   <!-- ===== News ===== -->
   <section class="jm-sec" id="news">
-    <h2><span class="em">📢</span>News</h2>
+    <h2><span class="em">📢</span><span class="lang-en">News</span><span class="lang-zh">最新动态</span></h2>
     <ul class="jm-news lang-en">
       <li><span class="jm-date">2026.12</span> Paper <b>LifeGS</b> accepted to <b>AAAI 2027</b> as <span class="jm-badge">Poster</span></li>
       <li><span class="jm-date">2026.06</span> Paper <b>HERO</b> accepted to <b>ECCV 2026</b> as <span class="jm-badge">Poster</span></li>
@@ -179,7 +179,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 
   <!-- ===== Publications ===== -->
   <section class="jm-sec" id="pub">
-    <h2><span class="em">📑</span>Publications</h2>
+    <h2><span class="em">📑</span><span class="lang-en">Publications</span><span class="lang-zh">学术论文</span></h2>
     <div class="jm-pubs">
 
       <div class="jm-pub-item">
@@ -226,7 +226,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 
   <!-- ===== Education ===== -->
   <section class="jm-sec" id="edu">
-    <h2><span class="em">🎓</span>Education</h2>
+    <h2><span class="em">🎓</span><span class="lang-en">Education</span><span class="lang-zh">教育背景</span></h2>
     <div class="jm-row">
       <div class="jm-logo"><img src="/images/中山大学-logo-2048px.png" alt="SYSU"></div>
       <div class="body">
@@ -267,7 +267,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 
   <!-- ===== Experience ===== -->
   <section class="jm-sec" id="exp">
-    <h2><span class="em">💼</span>Experience</h2>
+    <h2><span class="em">💼</span><span class="lang-en">Experience</span><span class="lang-zh">工作经历</span></h2>
     <div class="jm-row">
       <div class="jm-logo"><img src="/images/bytedance.png" alt="ByteDance"></div>
       <div class="body">
@@ -315,7 +315,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 
   <!-- ===== Awards ===== -->
   <section class="jm-sec" id="award">
-    <h2><span class="em">🏆</span>Awards</h2>
+    <h2><span class="em">🏆</span><span class="lang-en">Awards</span><span class="lang-zh">获奖荣誉</span></h2>
     <ul class="awards lang-en">
       <li><span>National Encouragement Scholarship</span><span class="yr">2023, 2024</span></li>
       <li><span>Outstanding Graduate of UESTC</span><span class="yr">2024</span></li>
