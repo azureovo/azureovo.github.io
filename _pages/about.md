@@ -200,7 +200,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
           <p class="pauthors"><span class="jm-me">Qing'an Zhang</span>, Wensheng Li, Chengying Gao</p>
           <div class="pmeta">
             <span class="pvenue"><em>CVPR 2026</em> · CCF-A · <span class="jm-badge hl">Highlight</span></span>
-            <span class="plinks"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_IR-HGP_Physically-Aware_Gaussian_Inverse_Rendering_for_High-Illumination_Scenes_via_Generative_CVPR_2026_paper.pdf">PDF</a></span>
+            <span class="plinks"><a href="https://azureovo.github.io/IR-HGP/" target="_blank">Project</a><a href="https://github.com/azureovo/IR-HGP" target="_blank">Code</a><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_IR-HGP_Physically-Aware_Gaussian_Inverse_Rendering_for_High-Illumination_Scenes_via_Generative_CVPR_2026_paper.pdf">PDF</a></span>
           </div>
           <p class="ptldr lang-en">IR-HGP disentangles material and lighting in high-illumination scenes with three modules: hybrid visibility decomposition, generative illumination priors, and physics-aware radiance correction, reaching SOTA relighting with real-time rendering.</p>
           <p class="ptldr lang-zh">IR-HGP 用混合可见性分解、生成式光照先验与物理感知辐射校正三个模块，在强高光场景下实现稳健的材质-光照解耦，达到 SOTA 重光照并可实时渲染。</p>
