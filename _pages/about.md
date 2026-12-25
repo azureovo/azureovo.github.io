@@ -89,9 +89,6 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
 .jm-row .t2{color:#4f46e5;font-size:.92rem;font-weight:600;}
 .jm-row .t3{color:#8a90a2;font-size:.85rem;margin-top:3px;}
 .jm-row .right{flex:0 0 auto;color:#8a90a2;font-size:.84rem;font-weight:600;text-align:right;padding-top:2px;white-space:nowrap;}
-.jm-attach{margin-top:14px;font-size:.86rem;color:#8a90a2;}
-.jm-attach a{color:#4f46e5;text-decoration:none;margin-right:14px;}
-.jm-attach a:hover{text-decoration:underline;}
 .jm-footer{text-align:center;color:#a5abbd;font-size:.8rem;margin-top:52px;padding-top:18px;border-top:1px solid #f0f1f7;}
 @media(max-width:640px){
   .jm-page{padding:18px 16px 26px;margin:14px auto 24px;border-radius:12px;}
@@ -248,18 +245,6 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
         <div class="t3 lang-zh">信息与软件工程学院</div>
       </div>
       <div class="right">2019.09 – 2024.06</div>
-    </div>
-    <div class="jm-attach lang-en">
-      📎 <a href="/files/成绩单.pdf" target="_blank">Transcript</a>
-      <a href="/files/四六级成绩.pdf" target="_blank">CET-4/6</a>
-      <a href="/files/比赛获奖.pdf" target="_blank">Competitions</a>
-      <a href="/files/其他获奖及证书.pdf" target="_blank">Honors</a>
-    </div>
-    <div class="jm-attach lang-zh">
-      📎 <a href="/files/成绩单.pdf" target="_blank">成绩单</a>
-      <a href="/files/四六级成绩.pdf" target="_blank">四六级</a>
-      <a href="/files/比赛获奖.pdf" target="_blank">比赛获奖</a>
-      <a href="/files/其他获奖及证书.pdf" target="_blank">部分荣誉</a>
     </div>
   </section>
 
