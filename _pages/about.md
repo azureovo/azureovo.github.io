@@ -123,18 +123,17 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
       <p class="addr lang-en">
         School of Computer Science, <a href="https://cse.sysu.edu.cn/">Sun Yat-sen University</a> · <a href="https://www.sysu-imsl.com/index.html">IMSL Lab</a><br>
         Advisor: <a href="https://cse.sysu.edu.cn/teacher/GaoChengying">Prof. Chengying Gao</a><br>
-        Guangzhou / Shenzhen, China<br>
-        Email: <u><code>zhangqan[at]mail2.sysu.edu.cn</code></u>
+        Guangzhou / Shenzhen, China
       </p>
       <p class="addr lang-zh">
         <a href="https://cse.sysu.edu.cn/">中山大学计算机学院</a> · <a href="https://www.sysu-imsl.com/index.html">智能与多媒体科学实验室（IMSL）</a><br>
         导师：<a href="https://cse.sysu.edu.cn/teacher/GaoChengying">高成英</a> 老师<br>
-        广州 / 深圳 · 中国<br>
-        Email: <u><code>zhangqan[at]mail2.sysu.edu.cn</code></u>
+        广州 / 深圳 · 中国
       </p>
       <div class="jm-social">
         <a href="https://github.com/azureovo" target="_blank"><i class="fab fa-github"></i> GitHub</a>
         <a href="https://scholar.google.com/citations?user=bKoppPMAAAAJ" target="_blank" rel="noopener" title="Google Scholar"><i class="fab fa-google"></i> Google Scholar</a>
+        <a href="mailto:zhangqan@mail2.sysu.edu.cn" title="Email: zhangqan[at]mail2.sysu.edu.cn"><i class="fas fa-envelope"></i> Email</a>
       </div>
     </div>
     <div class="jm-photo"><img src="/images/profile.png" alt="张清安"></div>
