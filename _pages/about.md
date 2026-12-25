@@ -134,7 +134,7 @@ body:not(.lang-zh) .lang-zh{display:none !important;}
       </p>
       <div class="jm-social">
         <a href="https://github.com/azureovo" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-        <a href="https://scholar.google.com/" target="_blank" title="Google Scholar"><i class="fab fa-google"></i> Google Scholar</a>
+        <a href="https://scholar.google.com/citations?user=bKoppPMAAAAJ" target="_blank" rel="noopener" title="Google Scholar"><i class="fab fa-google"></i> Google Scholar</a>
       </div>
     </div>
     <div class="jm-photo"><img src="/images/profile.png" alt="张清安"></div>
